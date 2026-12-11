@@ -1,0 +1,22 @@
+services:
+  janet:
+    build: .
+    container_name: janet
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      - PORT=8080
+    ports:
+      # Solo red local: no abras/redirijas este puerto en el router.
+      - "8080:8080"
+    # Editar config.json sin reconstruir la imagen (basta con reiniciar).
+    volumes:
+      - ./config.json:/app/config.json:ro
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "1m"
+        max-file: "3"

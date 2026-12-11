@@ -1,0 +1,35 @@
+{
+  "locale": "es-ES",
+  "timezone": "Europe/Madrid",
+
+  "city": "Santiago de Compostela",
+  "coords": { "lat": 42.8782, "lon": -8.5448 },
+
+  "team": {
+    "id": 558,
+    "name": "RC Celta de Vigo",
+    "badge": "Celta",
+    "competition": "PD",
+    "competitionLabel": "LALIGA EA SPORTS"
+  },
+
+  "buttons": [
+    { "label": "Próximo partido", "type": "nextMatch" },
+    { "label": "LaLiga", "type": "iframe", "url": "https://www.laliga.com/laliga-easports/clasificacion" },
+    { "label": "RC Celta", "type": "iframe", "url": "https://www.rccelta.es" }
+  ],
+
+  "refreshMinutes": { "weather": 15, "standings": 5, "calendar": 15 },
+  "cacheMinutes": { "weather": 10, "standings": 5, "calendar": 10 },
+
+  "nightMode": {
+    "enabled": true,
+    "start": "23:00",
+    "end": "07:00",
+    "dimOpacity": 0.55,
+    "fullyBrightness": { "day": 180, "night": 25 }
+  },
+
+  "modalAutoCloseSeconds": 120,
+  "dailyReloadAt": "04:00"
+}

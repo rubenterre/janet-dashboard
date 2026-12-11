@@ -1,0 +1,360 @@
+{
+  "_comment": "Datos de ejemplo (ficticios) con el formato de football-data.org v4. Se usan si no hay FOOTBALL_DATA_KEY.",
+  "competition": {
+    "code": "PD",
+    "name": "Primera Division"
+  },
+  "season": {
+    "startDate": "2026-08-16",
+    "endDate": "2027-05-23",
+    "currentMatchday": 16
+  },
+  "standings": [
+    {
+      "stage": "REGULAR_SEASON",
+      "type": "TOTAL",
+      "table": [
+        {
+          "position": 1,
+          "team": {
+            "id": 86,
+            "name": "Real Madrid CF",
+            "shortName": "Real Madrid",
+            "tla": "RMA"
+          },
+          "playedGames": 16,
+          "won": 12,
+          "draw": 3,
+          "lost": 1,
+          "points": 39,
+          "goalsFor": 36,
+          "goalsAgainst": 14,
+          "goalDifference": 22
+        },
+        {
+          "position": 2,
+          "team": {
+            "id": 81,
+            "name": "FC Barcelona",
+            "shortName": "Barça",
+            "tla": "FCB"
+          },
+          "playedGames": 16,
+          "won": 12,
+          "draw": 2,
+          "lost": 2,
+          "points": 38,
+          "goalsFor": 41,
+          "goalsAgainst": 17,
+          "goalDifference": 24
+        },
+        {
+          "position": 3,
+          "team": {
+            "id": 78,
+            "name": "Club Atlético de Madrid",
+            "shortName": "Atleti",
+            "tla": "ATM"
+          },
+          "playedGames": 16,
+          "won": 10,
+          "draw": 4,
+          "lost": 2,
+          "points": 34,
+          "goalsFor": 30,
+          "goalsAgainst": 13,
+          "goalDifference": 17
+        },
+        {
+          "position": 4,
+          "team": {
+            "id": 92,
+            "name": "Real Sociedad de Fútbol",
+            "shortName": "Real Sociedad",
+            "tla": "RSO"
+          },
+          "playedGames": 16,
+          "won": 8,
+          "draw": 4,
+          "lost": 4,
+          "points": 28,
+          "goalsFor": 24,
+          "goalsAgainst": 18,
+          "goalDifference": 6
+        },
+        {
+          "position": 5,
+          "team": {
+            "id": 558,
+            "name": "RC Celta de Vigo",
+            "shortName": "Celta",
+            "tla": "CEL"
+          },
+          "playedGames": 16,
+          "won": 8,
+          "draw": 4,
+          "lost": 4,
+          "points": 28,
+          "goalsFor": 25,
+          "goalsAgainst": 20,
+          "goalDifference": 5
+        },
+        {
+          "position": 6,
+          "team": {
+            "id": 90,
+            "name": "Real Betis Balompié",
+            "shortName": "Betis",
+            "tla": "BET"
+          },
+          "playedGames": 16,
+          "won": 7,
+          "draw": 5,
+          "lost": 4,
+          "points": 26,
+          "goalsFor": 23,
+          "goalsAgainst": 19,
+          "goalDifference": 4
+        },
+        {
+          "position": 7,
+          "team": {
+            "id": 94,
+            "name": "Villarreal CF",
+            "shortName": "Villarreal",
+            "tla": "VIL"
+          },
+          "playedGames": 16,
+          "won": 7,
+          "draw": 4,
+          "lost": 5,
+          "points": 25,
+          "goalsFor": 26,
+          "goalsAgainst": 22,
+          "goalDifference": 4
+        },
+        {
+          "position": 8,
+          "team": {
+            "id": 77,
+            "name": "Athletic Club",
+            "shortName": "Athletic",
+            "tla": "ATH"
+          },
+          "playedGames": 16,
+          "won": 6,
+          "draw": 6,
+          "lost": 4,
+          "points": 24,
+          "goalsFor": 20,
+          "goalsAgainst": 16,
+          "goalDifference": 4
+        },
+        {
+          "position": 9,
+          "team": {
+            "id": 559,
+            "name": "Sevilla FC",
+            "shortName": "Sevilla",
+            "tla": "SEV"
+          },
+          "playedGames": 16,
+          "won": 6,
+          "draw": 4,
+          "lost": 6,
+          "points": 22,
+          "goalsFor": 19,
+          "goalsAgainst": 21,
+          "goalDifference": -2
+        },
+        {
+          "position": 10,
+          "team": {
+            "id": 264,
+            "name": "CA Osasuna",
+            "shortName": "Osasuna",
+            "tla": "OSA"
+          },
+          "playedGames": 16,
+          "won": 5,
+          "draw": 6,
+          "lost": 5,
+          "points": 21,
+          "goalsFor": 17,
+          "goalsAgainst": 18,
+          "goalDifference": -1
+        },
+        {
+          "position": 11,
+          "team": {
+            "id": 82,
+            "name": "Getafe CF",
+            "shortName": "Getafe",
+            "tla": "GET"
+          },
+          "playedGames": 16,
+          "won": 5,
+          "draw": 5,
+          "lost": 6,
+          "points": 20,
+          "goalsFor": 14,
+          "goalsAgainst": 17,
+          "goalDifference": -3
+        },
+        {
+          "position": 12,
+          "team": {
+            "id": 87,
+            "name": "Rayo Vallecano de Madrid",
+            "shortName": "Rayo Vallecano",
+            "tla": "RAY"
+          },
+          "playedGames": 16,
+          "won": 4,
+          "draw": 7,
+          "lost": 5,
+          "points": 19,
+          "goalsFor": 16,
+          "goalsAgainst": 19,
+          "goalDifference": -3
+        },
+        {
+          "position": 13,
+          "team": {
+            "id": 95,
+            "name": "Valencia CF",
+            "shortName": "Valencia",
+            "tla": "VAL"
+          },
+          "playedGames": 16,
+          "won": 5,
+          "draw": 4,
+          "lost": 7,
+          "points": 19,
+          "goalsFor": 18,
+          "goalsAgainst": 22,
+          "goalDifference": -4
+        },
+        {
+          "position": 14,
+          "team": {
+            "id": 298,
+            "name": "Girona FC",
+            "shortName": "Girona",
+            "tla": "GIR"
+          },
+          "playedGames": 16,
+          "won": 4,
+          "draw": 6,
+          "lost": 6,
+          "points": 18,
+          "goalsFor": 19,
+          "goalsAgainst": 23,
+          "goalDifference": -4
+        },
+        {
+          "position": 15,
+          "team": {
+            "id": 89,
+            "name": "RCD Mallorca",
+            "shortName": "Mallorca",
+            "tla": "MAL"
+          },
+          "playedGames": 16,
+          "won": 4,
+          "draw": 5,
+          "lost": 7,
+          "points": 17,
+          "goalsFor": 15,
+          "goalsAgainst": 21,
+          "goalDifference": -6
+        },
+        {
+          "position": 16,
+          "team": {
+            "id": 80,
+            "name": "RCD Espanyol de Barcelona",
+            "shortName": "Espanyol",
+            "tla": "ESP"
+          },
+          "playedGames": 16,
+          "won": 4,
+          "draw": 5,
+          "lost": 7,
+          "points": 17,
+          "goalsFor": 16,
+          "goalsAgainst": 23,
+          "goalDifference": -7
+        },
+        {
+          "position": 17,
+          "team": {
+            "id": 263,
+            "name": "Deportivo Alavés",
+            "shortName": "Alavés",
+            "tla": "ALA"
+          },
+          "playedGames": 16,
+          "won": 3,
+          "draw": 7,
+          "lost": 6,
+          "points": 16,
+          "goalsFor": 14,
+          "goalsAgainst": 20,
+          "goalDifference": -6
+        },
+        {
+          "position": 18,
+          "team": {
+            "id": 285,
+            "name": "Elche CF",
+            "shortName": "Elche",
+            "tla": "ELC"
+          },
+          "playedGames": 16,
+          "won": 3,
+          "draw": 6,
+          "lost": 7,
+          "points": 15,
+          "goalsFor": 15,
+          "goalsAgainst": 24,
+          "goalDifference": -9
+        },
+        {
+          "position": 19,
+          "team": {
+            "id": 88,
+            "name": "Levante UD",
+            "shortName": "Levante",
+            "tla": "LEV"
+          },
+          "playedGames": 16,
+          "won": 3,
+          "draw": 4,
+          "lost": 9,
+          "points": 13,
+          "goalsFor": 16,
+          "goalsAgainst": 28,
+          "goalDifference": -12
+        },
+        {
+          "position": 20,
+          "team": {
+            "id": 1048,
+            "name": "Real Oviedo",
+            "shortName": "Oviedo",
+            "tla": "OVI"
+          },
+          "playedGames": 16,
+          "won": 2,
+          "draw": 5,
+          "lost": 9,
+          "points": 11,
+          "goalsFor": 11,
+          "goalsAgainst": 26,
+          "goalDifference": -15
+        }
+      ]
+    }
+  ]
+}

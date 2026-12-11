@@ -1,0 +1,13 @@
+{
+  "name": "janet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dashboard de pared Janet (RC Celta, tiempo, reloj)",
+  "type": "module",
+  "main": "server.js",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node server.js",
+    "demo": "DEMO=1 node server.js"
+  }
+}
